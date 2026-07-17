@@ -96,7 +96,7 @@ Microsoft **Power BI** (Epicode, 2026) · **Looker Studio** (M5) · **SQL / RDBM
 
 ---
 
-![GitHub public repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/JonathanSanthanam&label=Public%20Repos&query=public_repos&color=blue&logo=github&style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=JonathanSanthanam&label=Profile%20Views&color=blue&style=for-the-badge)
 
 ---
 
