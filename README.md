@@ -96,9 +96,7 @@ Microsoft **Power BI** (Epicode, 2026) · **Looker Studio** (M5) · **SQL / RDBM
 
 ---
 
-## 📊 GitHub Activity
-
-![Jonathan's GitHub stats](https://github-readme-stats.vercel.app/api?username=JonathanSanthanam&show_icons=true&theme=vue-dark&hide_border=false&hide_rank=true)
+![GitHub public repos](https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/JonathanSanthanam&label=Public%20Repos&query=public_repos&color=blue&logo=github&style=for-the-badge)
 
 ---
 
